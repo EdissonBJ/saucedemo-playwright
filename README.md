@@ -56,8 +56,10 @@ saved to `test-results/` and a trace is captured on the first retry
 (viewable with `npx playwright show-trace`).
 
 ## Project structure
+
+```
 saucedemo-playwright/
-├── playwright.config.ts     # Config: projects, timeouts, reporters, storageState wiring
+├── playwright.config.ts      # Config: projects, timeouts, reporters, storageState wiring
 ├── tsconfig.json
 ├── fixtures/
 │   └── pom.fixture.ts        # test.extend that injects Page Objects into specs
@@ -73,8 +75,10 @@ saucedemo-playwright/
 │   ├── cart.spec.ts
 │   ├── checkout.spec.ts
 │   ├── logout.spec.ts
-│   └── error-checkout.spec.ts
+│   ├── error-checkout.spec.ts
+│   └── performance.spec.ts   # Lead add-on: documented load budget
 └── .auth/                    # storageState output (gitignored, created on first run)
+```
 
 ## Design decisions
 
